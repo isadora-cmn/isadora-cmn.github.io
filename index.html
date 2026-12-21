@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isadora · Dados e IA</title>
+<meta name="description" content="Portfólio da Isadora: AI Developer Intern no Mercado Eletrônico, ex-analista de dados. Projetos de IA, dados e automação.">
+<meta property="og:title" content="Isadora · Dados e IA">
+<meta property="og:description" content="Código, dados e IA. Projetos, minha história e uma cobra caçando bugs.">
+<meta name="theme-color" content="#131C26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Cg fill='%23D98BA1' stroke='%23131C26' stroke-width='.8'%3E%3Cpath transform='rotate(0)' d='M0 0C-6-4-6-12-2-14L0-11.5L2-14C6-12 6-4 0 0Z'/%3E%3Cpath transform='rotate(72)' d='M0 0C-6-4-6-12-2-14L0-11.5L2-14C6-12 6-4 0 0Z'/%3E%3Cpath transform='rotate(144)' d='M0 0C-6-4-6-12-2-14L0-11.5L2-14C6-12 6-4 0 0Z'/%3E%3Cpath transform='rotate(216)' d='M0 0C-6-4-6-12-2-14L0-11.5L2-14C6-12 6-4 0 0Z'/%3E%3Cpath transform='rotate(288)' d='M0 0C-6-4-6-12-2-14L0-11.5L2-14C6-12 6-4 0 0Z'/%3E%3C/g%3E%3Ccircle r='2.6' fill='%23131C26'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.t-cyber{--bg:#131C26;--panel:#1A2431;--ink:#EEF1F5;--sub:#A3AEBC;--acc:#D98BA1;--onacc:#131C26;--acc2:#E9A5B8;--onacc2:#131C26;--line:#263243;--btnline:#607190;--chip:#1F2A39;--rain:#46566C;--head:#F2C4D1;--h1:#FFFFFF;--h2:#F2C4D1;--h3:#D98BA1;--petal:#E9A9BA;--branch:#8A7680;--veil:rgba(14,23,33,.88)}
+.t-cute{--bg:#FFF9FB;--panel:#FFFFFF;--ink:#1C1517;--sub:#6A5A60;--acc:#C2185B;--onacc:#FFFFFF;--acc2:#C8336A;--onacc2:#FFFFFF;--line:#F2D9E1;--btnline:#E3C9D2;--chip:#FDEBF1;--rain:#E9C9D4;--head:#C2185B;--h1:#1C1517;--h2:#C2185B;--h3:#E77FA0;--petal:#F7A8C0;--branch:#3A2A2F;--veil:rgba(255,249,251,.88)}
+.pf{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;min-height:100vh}
+.pix{font-family:'VT323',ui-monospace,monospace}
+.holo{background:linear-gradient(90deg,var(--h1),var(--h2),var(--h3),var(--h1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.win{background:var(--panel);border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;padding:8px 14px;border-bottom:2px solid var(--line);font-family:'VT323',monospace;font-size:20px;color:var(--sub)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--ink);font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--btnline);background:transparent;color:var(--ink);font-family:'VT323',monospace;font-size:22px;cursor:pointer;text-decoration:none;box-sizing:border-box}
+a{color:var(--acc)}a:hover{color:var(--acc2)}nav a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 18px;border:2px solid var(--btnline);border-radius:999px;font-family:'VT323',monospace;font-size:21px;color:var(--ink);text-decoration:none}nav a:hover,nav a:focus-visible{background:var(--chip);border-color:var(--acc);color:var(--acc)}
+.stk .chip{font-size:12px;padding:3px 9px}
+.petal{animation:drift linear infinite}@keyframes drift{from{top:-3%}to{top:101%}}
+.sway{animation:sway 4s ease-in-out infinite alternate}@keyframes sway{from{transform:translateX(-18px) rotate(-25deg)}to{transform:translateX(18px) rotate(35deg)}}
+.board:focus{outline:none}.board:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.btn:focus-visible,.cell:focus-visible,.cat:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.mx{animation:fall linear infinite}@keyframes fall{from{transform:translateY(-100%)}to{transform:translateY(130%)}}
+.trail{white-space:pre-line;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 85%);mask-image:linear-gradient(to bottom,transparent,#000 85%)}
+.leg{transform-box:fill-box;transform-origin:50% 0;animation:step .35s ease-in-out infinite alternate}.leg.b{animation-delay:-.35s}@keyframes step{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.bug{display:flex;animation:pop .18s ease-out}@keyframes pop{from{transform:scale(.3)}}
+.hop{animation:hop .5s ease-out}@keyframes hop{35%{transform:translateY(-16px)}}
+@media (prefers-reduced-motion: reduce){.mx,.leg,.blink,.bug,.hop,.petal,.sway{animation:none!important}.roam{transition:none!important}}
+</style>
+<style>html{background:#131C26}#app{min-height:100vh}@media (max-width:520px){a.btn[href^="mailto:"]{max-width:100%;font-size:17px;overflow-wrap:anywhere;justify-content:center;text-align:center;line-height:1.2;padding:6px 14px}}</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="font-family:sans-serif;padding:24px;color:#EEF1F5">Este site precisa de JavaScript. Me encontra no <a style="color:#D98BA1" href="https://www.linkedin.com/in/isadora-cmn/">LinkedIn</a> ou no <a style="color:#D98BA1" href="https://github.com/isadora-cmn">GitHub</a>.</p></noscript>
+<script src="vendor/preact.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
