@@ -76,7 +76,7 @@ a{color:var(--acc)}a:hover{color:var(--acc2)}nav a{display:inline-flex;align-ite
 .catname{position:absolute;bottom:calc(100% + 8px);left:50%;padding:0 9px;border-radius:7px;background:var(--acc);color:var(--onacc);font-size:19px;white-space:nowrap;opacity:0;pointer-events:none;transform:translateX(-50%);transition:opacity .15s}
 .catpick:hover .catname,.catpick:focus-visible .catname{opacity:1;animation:cname .45s ease-in-out infinite alternate}
 @keyframes cname{from{transform:translateX(-50%) rotate(-7deg)}to{transform:translateX(-50%) translateY(-3px) rotate(7deg)}}
-.pol{position:relative;cursor:default;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .35s}
+.pol{position:relative;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .35s}
 .pol-a{transform:rotate(-3deg)}.pol-b{transform:rotate(3deg)}
 .pol-a:hover{transform:rotate(2deg) translateY(-8px) scale(1.06);animation:pwa .6s ease-in-out}
 .pol-b:hover{transform:rotate(-2deg) translateY(-8px) scale(1.06);animation:pwb .6s ease-in-out}
@@ -104,6 +104,8 @@ a{color:var(--acc)}a:hover{color:var(--acc2)}nav a{display:inline-flex;align-ite
 .car img{-webkit-user-drag:none;pointer-events:none}
 .car>.pcard:nth-child(4n+2){animation-delay:-1.5s}.car>.pcard:nth-child(4n+3){animation-delay:-3s}.car>.pcard:nth-child(4n){animation-delay:-4.5s}
 .car>.pcard:nth-child(4n+2)::before{animation-delay:1.7s}.car>.pcard:nth-child(4n+3)::before{animation-delay:3.4s}.car>.pcard:nth-child(4n)::before{animation-delay:5.1s}
+.sky{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 55%,rgba(0,0,0,.6) 75%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 55%,rgba(0,0,0,.6) 75%,transparent 100%)}
+.sky-d{-webkit-mask-image:none;mask-image:none}
 .carwrap{position:relative}
 .carnav{position:absolute;top:24px;bottom:34px;z-index:3;width:min(120px,11%);padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;opacity:0;transition:opacity .25s}
 .carprev{left:-24px;justify-content:flex-start;padding-left:14px}.carnext{right:-24px;justify-content:flex-end;padding-right:14px}
@@ -146,6 +148,6 @@ a{color:var(--acc)}a:hover{color:var(--acc2)}nav a{display:inline-flex;align-ite
 <div id="app"></div>
 <noscript><p style="font-family:sans-serif;padding:24px;color:#EEF1F5">Este site precisa de JavaScript. Me encontra no <a style="color:#D98BA1" href="https://www.linkedin.com/in/isadora-cmn/">LinkedIn</a> ou no <a style="color:#D98BA1" href="https://github.com/isadora-cmn">GitHub</a>.</p></noscript>
 <script src="vendor/preact.min.js"></script>
-<script src="app.js?v=894ed4f087"></script>
+<script src="app.js?v=387d5d794f"></script>
 </body>
 </html>
