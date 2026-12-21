@@ -2,7 +2,7 @@
 
 Meu portfólio: código, dados e IA, com uma cerejeira, um Snake Game e dois gatos (Loki e Isis) passeando pela página.
 
-**Site:** https://isadora-cmn.github.io/isadora-portifolio.site/
+**Site:** https://isadora-cmn.github.io/
 
 ## O que tem
 
